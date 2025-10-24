@@ -1,0 +1,50 @@
+Keyword , if
+special character , (
+identifier , x
+op , >
+NUMBER , 5
+special character , )
+special character , {
+identifier , x
+op , =
+identifier , x
+op , +
+NUMBER , 1
+special character , ;
+special character , }
+keyword , else
+special character , {
+identifier , x
+op , =
+NUMBER , 3
+special character , ;
+special character , }
+Keyword , if
+special character , (
+identifier , y
+op , <
+NUMBER , 10
+special character , )
+special character , {
+identifier , y
+op , =
+identifier , y
+op , *
+NUMBER , 2
+special character , ;
+special character , }
+keyword , while
+special character , (
+identifier , x
+op , !
+op , =
+NUMBER , 0
+special character , )
+special character , {
+identifier , y
+op , =
+NUMBER , 6
+op , /
+identifier , x
+special character , ;
+special character , }
